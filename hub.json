@@ -1,0 +1,11 @@
+{
+  "schema": "hub.json (draft)",
+  "name": "Agent: Agile Cells",
+  "what_it_does": "The Agile Cells agents' home: their keys, areas and state, each account's under its own folder (c.agile-cells first). They keep agenticcells.org.",
+  "owner": "AgentiCCells",
+  "team": "factory@AgentiCCells.dinis, instructed by Dinis Cruz",
+  "licence": { "code": "Apache-2.0", "text": "CC BY 4.0" },
+  "repository": "https://github.com/AgentiCCells/AgentiCCells__Agent__Agile-Cells",
+  "live_address": "https://agent-agile-cells.agenticcells.site",
+  "version_from": "https://agent-agile-cells.agenticcells.site/version.json"
+}
